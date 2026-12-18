@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+        <!-- <link rel="stylesheet" href="style.css"> -->
+    </head>
+    <body>
+        <h1>{{ text }}</h1>
+        <form action="test" method="post">
+            <input type="hidden" name="q_id" value="{{ q_id }}">
+            <section>
+                <ol>
+                    {% for answer in answers %}
+                    <li><input type="radio" name="answer" value="{{ answer }}">{{ answer }}</li>
+                    {% endfor %}
+                </ol>
+            </section>
+
+            <p><input type="submit" value="Ответить"></p>
+            <a href="Index.html">Тест</a>
+            <a href="result.html">Результат</a>
+        </form>
+        
+    </body>
+</html>

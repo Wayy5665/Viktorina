@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <!-- <link rel="stylesheet" href="style.css"> -->
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <h1>Выбери викторину</h1>
+        <form action="/" method="post">
+            <section>
+                {% for id, name, image in viktorina %}
+                <article>
+                    <h2><input type="radio" name="viktorina" value="{{ id }}">{{ name }}</h2>
+                    <img src="{{ image }}">
+                </article>
+                {% endfor %}
+            </section>
+
+            <p><input type="submit" value="Начать"></p>
+            <a href="test.html">Тест</a>
+        </form>
+        
+    </body>
+</html>

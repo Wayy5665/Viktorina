@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <!-- <link rel="stylesheet" href="style.css"> -->
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <h1>Результат</h1>
+        <ol>
+            {% for answer in answers %}
+                <li>{{ answer }}/1</li>
+            {% endfor %}
+        </ol>
+        <a href="Index.html">Заново</a>
+
+        
+    </body>
+</html>
