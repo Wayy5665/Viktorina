@@ -33,7 +33,7 @@ NEXT_QUESTION_ID = """SELECT content.id,
     AND content.id > ? AND content.test_id = ?
     ORDER BY content.id"""
 
-CHEK_RIGHTS = """SELECT content.id, voprosi.text, voprosi.correct
+CHECK_RIGHTS = """SELECT content.id, voprosi.text, voprosi.correct
     FROM voprosi, content
     WHERE content.id = ? AND (voprosi.correct LIKE ?)"""
 

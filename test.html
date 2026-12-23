@@ -11,6 +11,7 @@
         <h1>{{ text }}</h1>
         <form action="test" method="post">
             <input type="hidden" name="q_id" value="{{ q_id }}">
+            <input type="hidden" name="text" value="{{ text }}">
             <section>
                 <ol>
                     {% for answer in answers %}
